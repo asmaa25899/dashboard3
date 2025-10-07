@@ -1,0 +1,100 @@
+* {
+  padding: 0;
+  margin: 0;
+  color: rgb(253, 252, 253);
+  font-family: sans-serif;
+}
+
+body {
+  background-color: rgb(235, 68, 151);
+  display: flex;
+}
+
+
+
+
+.img-box{
+    width: 50%;
+    height: 50%;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid white;
+    flex-shrink: 0;
+}
+
+.img-box img{
+    width: 100%;
+}
+
+.profile{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.profile h2{
+    font-size: 20px;
+    text-transform: capitalize;
+}
+
+
+
+.menu{
+    background-color: rgb(215, 205, 250);
+    width: 35px;
+    height: 100vh;
+    padding: 20px;
+    overflow: hidden;
+    transition: .5s;
+}
+.menu:hover{
+    width: 260px;
+}
+ul{
+    list-style: none;
+    position: relative;
+    height: 95%;
+}
+ul li a{
+    display: block;
+    text-decoration: none;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    display: flex; 
+    align-items: center;
+    gap: 40px;
+    transition: .5s;
+
+}
+
+ul li a:hover, .active, .data-info .box:hover, td:hover{
+    background-color: #ffffff55;
+}
+
+.log-out{
+    position: absolute;
+    bottom: 0;
+    width: 100%
+
+}
+.log-out a{
+    background-color: rgb(250, 136, 189);
+}
+
+ul li a i{
+    font: size 40px;
+}
+
+/* .content{
+    width: 100%;
+    margin: 10px;
+    
+    
+} */
+
+
+.dashboard-container {
+  flex: 1;
+  padding: 70px;
+  background-color: #c00a0a;
+}
